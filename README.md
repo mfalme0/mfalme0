@@ -17,9 +17,6 @@
 <a href="https://www.instagram.com/mfalme.01"><img src="https://img.shields.io/badge/INSTAGRAM-mfalme.01-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" height="28"></a>
 </div>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/mfalme0/mfalme0/main/assets/intro.svg" alt="Terminal session: not as smart as iamtyroon or fideliskaruri, so please let me" width="100%">
-</div>
 <hr>
 
 ## man mfalme0
