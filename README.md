@@ -418,5 +418,5 @@ please let me.
 <div align="center">
 <img src="https://img.shields.io/badge/WEBSITE-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" height="30">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="30">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="30">
+<a href="https://linkedin.com/in/josephgitauc"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="30"></a>
 </div>
