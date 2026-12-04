@@ -328,13 +328,6 @@ Genuinely unknown. I'm counting. If you know, please fix it.
 </details>
 
 <details>
-<summary><strong>your bio says you're not as smart as two specific people. is that a joke?</strong></summary>
-
-Half joke. The other half is that nobody who calls themselves that is ever available for work - and I'm very available for work. So I left it where you'd see it before you scrolled.
-
-</details>
-
-<details>
 <summary><strong>have you actually run this in production?</strong></summary>
 
 Yes. It broke. I fixed it. That's the entire résumé, and it's why the numbers near the top of this page exist.
