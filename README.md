@@ -9,9 +9,6 @@
 <img src="https://img.shields.io/static/v1?label=PLEASE&message=LET%20ME&color=DB2777&style=for-the-badge" alt="Please let me" height="30">
 </div>
 
-<div align="center">
-<img src="assets/intro.svg" alt="Terminal session" width="100%">
-</div>
 <hr>
 
 ## man mfalme0
