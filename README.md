@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://raw.githubusercontent.com/mfalme0/mfalme0/main/assets/header.svg" alt="mfalme·0 — systems, platform, automation" width="100%">
+<img src="assets/header.svg" alt="mfalme·0 — systems, platform, automation" width="100%">
 </div>
 
 <div align="center">
@@ -10,15 +10,7 @@
 </div>
 
 <div align="center">
-<a href="https://github.com/mfalme0"><img src="https://img.shields.io/badge/GITHUB-mfalme0-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="28"></a>
-<a href="https://mfalme.runs-on.dev"><img src="https://img.shields.io/badge/WEB-mfalme.runs--on.dev-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" height="28"></a>
-<a href="https://x.com/joemfalme001"><img src="https://img.shields.io/badge/X-@joemfalme001-000000?style=flat-square&logo=x&logoColor=white" alt="X" height="28"></a>
-<a href="https://www.linkedin.com/in/joseph-g-471678208/"><img src="https://img.shields.io/badge/LINKEDIN-joseph--g-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="28"></a>
-<a href="https://www.instagram.com/mfalme.01"><img src="https://img.shields.io/badge/INSTAGRAM-mfalme.01-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" height="28"></a>
-</div>
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/mfalme0/mfalme0/main/assets/intro.svg" alt="Terminal session: not as smart as iamtyroon or fideliskaruri, so please let me" width="100%">
+<img src="assets/intro.svg" alt="Terminal session" width="100%">
 </div>
 <hr>
 
@@ -55,7 +47,7 @@ BUGS
 
 AUTHOR
     Joseph. Nairobi.
-    Not as smart as two specific people. Please let me.
+    Please let me.
 ```
 
 <details>
@@ -94,11 +86,11 @@ assumes the network is gone, because eventually it is. sms and the sim toolkit a
 </table>
 
 <div align="center">
-<a href="https://github.com/mfalme0/nexus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=nexus&theme=tokyonight&hide_border=true" alt="nexus" width="400"></a>
-<a href="https://github.com/mfalme0/atlas"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=atlas&theme=tokyonight&hide_border=true" alt="atlas" width="400"></a>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=nexus&theme=tokyonight&hide_border=true" alt="nexus" width="400">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=atlas&theme=tokyonight&hide_border=true" alt="atlas" width="400">
 <br>
-<a href="https://github.com/mfalme0/neo-learn"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=neo-learn&theme=tokyonight&hide_border=true" alt="neo-learn" width="400"></a>
-<a href="https://github.com/mfalme0/open-zengee"><img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=open-zengee&theme=tokyonight&hide_border=true" alt="open-zengee" width="400"></a>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=neo-learn&theme=tokyonight&hide_border=true" alt="neo-learn" width="400">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=mfalme0&repo=open-zengee&theme=tokyonight&hide_border=true" alt="open-zengee" width="400">
 </div>
 <hr>
 
@@ -119,7 +111,7 @@ assumes the network is gone, because eventually it is. sms and the sim toolkit a
 </td>
 <td width="50%" valign="top">
 <strong>💸 monies</strong><br>
-<sub><em>"what ganji and mullah wishes theyc ould be"</em> - and yes, the typo is in the repo description. it stays.</sub><br><br>
+<sub><em>"what they wish they could be"</em> - and yes, the typo is in the repo description. it stays.</sub><br><br>
 <strong>📄 archie → Archiewebapp</strong><br>
 <sub>archiving paper documents, then the web app that replaced the paper. <code>archie</code> is the empty jar. <code>Archiewebapp</code> is what's in it.</sub><br><br>
 <strong>🚗 ndai.com</strong><br>
@@ -139,8 +131,8 @@ assumes the network is gone, because eventually it is. sms and the sim toolkit a
 </table>
 
 <div align="center">
-<a href="https://github.com/mfalme0?tab=repositories"><img src="https://img.shields.io/badge/BROWSE-ALL%2022%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Browse all repositories"></a>
-<a href="https://github.com/mfalme0?tab=repositories&sort=stargazers"><img src="https://img.shields.io/badge/%E2%AD%89%20FOUR%20STARS%20TOTAL-100-D1D5DB?style=for-the-badge&logo=star&logoColor=white" alt="Four stars in total, and counting"></a>
+<img src="https://img.shields.io/badge/BROWSE-ALL%2022%20REPOSITORIES-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Browse all repositories">
+<img src="https://img.shields.io/badge/%E2%AD%89%20FOUR%20STARS%20TOTAL-100-D1D5DB?style=for-the-badge&logo=star&logoColor=white" alt="Four stars in total, and counting">
 </div>
 <hr>
 
@@ -151,19 +143,19 @@ assumes the network is gone, because eventually it is. sms and the sim toolkit a
 
 ```text
  1  automate the second occurrence.
-    the first time is research, the second is a bug report.
+     the first time is research, the second is a bug report.
 
  2  make failure loud and boring.
-    alert early, page rarely, never let a silent failure live.
+     alert early, page rarely, never let a silent failure live.
 
  3  prefer the reversible.
-    a flag beats a rollback beats a migration you can't undo.
+     a flag beats a rollback beats a migration you can't undo.
 
  4  delete before you optimise.
-    the fastest code is the code you removed.
+     the fastest code is the code you removed.
 
  5  document the why, not the what.
-    the commit already says what changed.
+     the commit already says what changed.
 ```
 
 <details>
@@ -409,7 +401,7 @@ Every claim on this page is measured, linked, or a joke. If you find one that is
 </div>
 
 <div align="center">
-<a href="https://mfalme.runs-on.dev"><img src="https://img.shields.io/badge/LET%27S%20BUILD%20SOMETHING%20RELIABLE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Let's build something reliable"></a>
+<img src="https://img.shields.io/badge/LET%27S%20BUILD%20SOMETHING%20RELIABLE-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Let's build something reliable">
 </div>
 
 ```text
@@ -424,8 +416,7 @@ please let me.
 ```
 
 <div align="center">
-<a href="https://mfalme.runs-on.dev"><img src="https://img.shields.io/badge/WEBSITE-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" height="30"></a>
-<a href="https://github.com/mfalme0"><img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="30"></a>
-<a href="https://www.linkedin.com/in/joseph-g-471678208/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="30"></a>
-<a href="https://www.instagram.com/mfalme.01"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" height="30"></a>
+<img src="https://img.shields.io/badge/WEBSITE-7C3AED?style=flat-square&logo=googlechrome&logoColor=white" alt="Website" height="30">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" height="30">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" height="30">
 </div>
