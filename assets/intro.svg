@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Terminal session: whoami shows mfalme0 in Nairobi; cat bio.md reads not as smart as iamtyroon or fideliskaruri, so please let me; ship.sh production reports everything still up.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img" aria-label="Terminal session: whoami shows mfalme0 in Nairobi; cat bio.md reads so please let me; ship.sh production reports everything still up.">
   <title>~/first-contact</title>
   <defs>
     <linearGradient id="win" x1="0" y1="0" x2="1" y2="1">
@@ -32,7 +32,7 @@
     <g clip-path="url(#c1)"><text x="48" y="95"><tspan fill="#4ADE80">$</tspan><tspan fill="#7C8AA5"> whoami</tspan></text></g>
     <g clip-path="url(#c2)"><text x="48" y="125" fill="#CBD5E1">mfalme0 · nairobi · UTC+3</text></g>
     <g clip-path="url(#c3)"><text x="48" y="155"><tspan fill="#4ADE80">$</tspan><tspan fill="#7C8AA5"> cat bio.md</tspan></text></g>
-    <g clip-path="url(#c4)"><text x="48" y="185" fill="#CBD5E1">not as smart as @iamtyroon or @fideliskaruri.</text></g>
+    <g clip-path="url(#c4)"><text x="48" y="185" fill="#CBD5E1">so please let me.</text></g>
     <g clip-path="url(#c5)"><text x="48" y="215" fill="#E879F9" font-weight="700">so please let me.</text></g>
     <g clip-path="url(#c6)"><text x="48" y="245"><tspan fill="#4ADE80">$</tspan><tspan fill="#7C8AA5"> ./ship.sh --production</tspan></text></g>
     <g clip-path="url(#c7)"><text x="48" y="275"><tspan fill="#4ADE80">✓</tspan><tspan fill="#CBD5E1">  everything still up</tspan></text></g>
